@@ -214,3 +214,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data files
+# They are deleted often in testing
+.csv
+
+# MOdel Metadata
+# catboost_info/
