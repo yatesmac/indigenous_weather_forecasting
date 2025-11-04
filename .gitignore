@@ -217,7 +217,7 @@ __marimo__/
 
 # Data files
 # They are deleted often in testing
-.csv
+# .csv
 
 # MOdel Metadata
 # catboost_info/
